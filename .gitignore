@@ -1,0 +1,27 @@
+# Build outputs
+build/
+out/
+cmake-build-*/
+*.exe
+*.obj
+*.pdb
+*.user
+
+# Qt generated files
+*.pro.user
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Editor files
+.vscode/
+.idea/
+
+# Local/private files
+*.log
+*.pdf
+*.png
+*.jpg
+*.mp4
+private/
+
